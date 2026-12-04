@@ -1,0 +1,10 @@
+{
+  "versionCode": 198,
+  "versionName": "2.97",
+  "downloaderCode": "9339731",
+  "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
+  "mandatory": true,
+  "publishedAt": "2026-12-04",
+  "changelog": "v2.97: El foco D-Pad regresa al boton de Subtitulos/Audio/Calidad al cerrar el modal en lugar de saltar a Reproducir.",
+  "releaseNotes": "v2.97: El foco D-Pad regresa al boton de Subtitulos/Audio/Calidad al cerrar el modal en lugar de saltar a Reproducir."
+}
