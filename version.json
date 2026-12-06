@@ -1,12 +1,12 @@
 {
-  "versionCode": 202,
-  "versionName": "3.01",
+  "versionCode": 203,
+  "versionName": "3.02",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": false,
   "publishedAt": "2026-12-06",
-  "changelog": "Mejora las sinopsis en español de películas y series. Si no hay una traducción verificada, se indica en lugar de mostrar el texto en inglés.",
-  "releaseNotes": "Mejora las sinopsis en español de películas y series. Si no hay una traducción verificada, se indica en lugar de mostrar el texto en inglés.",
-  "sha256": "151fc493dee66dd66f67e97c6e4e7f85cf673418e59dad7ac2b084c60c950909",
-  "sizeBytes": 25748323
+  "changelog": "La búsqueda encuentra películas y series por su nombre en español u original. Los resultados no dependen de que termine de cargar la pantalla de inicio.",
+  "releaseNotes": "La búsqueda encuentra películas y series por su nombre en español u original. Los resultados no dependen de que termine de cargar la pantalla de inicio.",
+  "sha256": "6b5c7e96c06606b06e8820511beeea493f40abf9e630cbacc479c58dcd69bd65",
+  "sizeBytes": 25748327
 }
