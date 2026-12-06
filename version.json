@@ -1,12 +1,10 @@
 {
-  "versionCode": 203,
-  "versionName": "3.02",
+  "versionCode": 204,
+  "versionName": "3.03",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
-  "mandatory": false,
+  "mandatory": true,
   "publishedAt": "2026-12-06",
-  "changelog": "La búsqueda encuentra películas y series por su nombre en español u original. Los resultados no dependen de que termine de cargar la pantalla de inicio.",
-  "releaseNotes": "La búsqueda encuentra películas y series por su nombre en español u original. Los resultados no dependen de que termine de cargar la pantalla de inicio.",
-  "sha256": "6b5c7e96c06606b06e8820511beeea493f40abf9e630cbacc479c58dcd69bd65",
-  "sizeBytes": 25748327
+  "changelog": "v3.03: Mejoras integrales VOD (Peliculas, Series y Conciertos): cache Coil alineada, MovieCard limpia estilo Apple TV, Post-Play mejorado, selector de episodios in-player, tamano de subtitulos personalizable, cache LRU de Detalle y Conciertos en 1 llamada.",
+  "releaseNotes": "v3.03: Mejoras integrales VOD (Peliculas, Series y Conciertos): cache Coil alineada, MovieCard limpia estilo Apple TV, Post-Play mejorado, selector de episodios in-player, tamano de subtitulos personalizable, cache LRU de Detalle y Conciertos en 1 llamada."
 }
