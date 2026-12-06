@@ -1,10 +1,10 @@
 {
-  "versionCode": 200,
-  "versionName": "2.99",
+  "versionCode": 201,
+  "versionName": "3.00",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-05",
-  "changelog": "La búsqueda espera dos segundos después de la última tecla. Nuevos filtros Todas, Películas y Series; la búsqueda consulta el catálogo de cada tipo sin depender de los títulos en pantalla.",
-  "releaseNotes": "La búsqueda espera dos segundos después de la última tecla. Nuevos filtros Todas, Películas y Series; la búsqueda consulta el catálogo de cada tipo sin depender de los títulos en pantalla."
+  "changelog": "Atrás vuelve al contenido anterior sin cerrar la pantalla de origen. La búsqueda empieza al terminar la pausa de dos segundos, muestra primero las coincidencias del catálogo local y distingue una fuente lenta de una búsqueda sin resultados.",
+  "releaseNotes": "Atrás vuelve al contenido anterior sin cerrar la pantalla de origen. La búsqueda empieza al terminar la pausa de dos segundos, muestra primero las coincidencias del catálogo local y distingue una fuente lenta de una búsqueda sin resultados."
 }
