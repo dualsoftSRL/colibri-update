@@ -1,12 +1,12 @@
 {
-  "versionCode": 205,
-  "versionName": "3.04",
+  "versionCode": 206,
+  "versionName": "3.05",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": false,
   "publishedAt": "2026-12-08",
-  "changelog": "Colibrí conserva el minuto exacto de cada serie, avanza al siguiente episodio al terminar y actualiza Seguir viendo al regresar. Solo marca una serie como vista al terminar todos los episodios disponibles.",
-  "releaseNotes": "Colibrí conserva el minuto exacto de cada serie, avanza al siguiente episodio al terminar y actualiza Seguir viendo al regresar. Solo marca una serie como vista al terminar todos los episodios disponibles.",
-  "sha256": "f6da75378e9e7be98dc4e9227bf25ba7da2421b78537389452fe652fc05a58b8",
-  "sizeBytes": 25781095
+  "changelog": "El menú de audio muestra todas las pistas numeradas, incluso si tienen el mismo nombre. La sincronización conserva el episodio, el minuto y las marcas de episodios terminados frente a historiales más antiguos.",
+  "releaseNotes": "El menú de audio muestra todas las pistas numeradas, incluso si tienen el mismo nombre. La sincronización conserva el episodio, el minuto y las marcas de episodios terminados frente a historiales más antiguos.",
+  "sha256": "b36e82fab4a1785b7ccc5af4e9ebfb9504ed80eed6db6bdcd5c4e02a9de4f92e",
+  "sizeBytes": 25797479
 }
