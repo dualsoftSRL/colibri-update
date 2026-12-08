@@ -1,12 +1,12 @@
 {
-  "versionCode": 206,
-  "versionName": "3.05",
+  "versionCode": 207,
+  "versionName": "3.06",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": false,
   "publishedAt": "2026-12-08",
-  "changelog": "El menú de audio muestra todas las pistas numeradas, incluso si tienen el mismo nombre. La sincronización conserva el episodio, el minuto y las marcas de episodios terminados frente a historiales más antiguos.",
-  "releaseNotes": "El menú de audio muestra todas las pistas numeradas, incluso si tienen el mismo nombre. La sincronización conserva el episodio, el minuto y las marcas de episodios terminados frente a historiales más antiguos.",
-  "sha256": "b36e82fab4a1785b7ccc5af4e9ebfb9504ed80eed6db6bdcd5c4e02a9de4f92e",
-  "sizeBytes": 25797479
+  "changelog": "Audio y versión permite probar cada copia del episodio y ver sus pistas reales sin perder el punto de reproducción. Las etiquetas del proveedor se muestran por separado del idioma detectado.",
+  "releaseNotes": "Audio y versión permite probar cada copia del episodio y ver sus pistas reales sin perder el punto de reproducción. Las etiquetas del proveedor se muestran por separado del idioma detectado.",
+  "sha256": "f64702734a21339e16bb74a8d034ec77f9d18d0d670a665f7c596562f116568b",
+  "sizeBytes": 25797475
 }
