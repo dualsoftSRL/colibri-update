@@ -1,12 +1,12 @@
 {
-  "versionCode": 208,
-  "versionName": "3.07",
+  "versionCode": 209,
+  "versionName": "3.08",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": false,
   "publishedAt": "2026-12-09",
-  "changelog": "Películas y series usan solo el catálogo de la cuenta activa de AXE. Se eliminan las copias heredadas de otras listas; la TV en vivo no cambia.",
-  "releaseNotes": "Películas y series usan solo el catálogo de la cuenta activa de AXE. Se eliminan las copias heredadas de otras listas; la TV en vivo no cambia.",
-  "sha256": "3def6f60c2d00b1b429cc3b0d024d6fd01fdaa63c26b3dce7848ab04d30580ed",
+  "changelog": "Corrige el arranque detenido al 10%. Los perfiles y la primera lista disponible ya no esperan al catálogo completo. Si AXE no responde, la app indica el motivo y permite reintentar.",
+  "releaseNotes": "Corrige el arranque detenido al 10%. Los perfiles y la primera lista disponible ya no esperan al catálogo completo. Si AXE no responde, la app indica el motivo y permite reintentar.",
+  "sha256": "8df730635ed90b29def1a153da2fdf573b1a63ce7d900b937a0cf51583c6fa3e",
   "sizeBytes": 25781091
 }
