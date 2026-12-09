@@ -1,12 +1,12 @@
 {
-  "versionCode": 207,
-  "versionName": "3.06",
+  "versionCode": 208,
+  "versionName": "3.07",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": false,
-  "publishedAt": "2026-12-08",
-  "changelog": "Audio y versión permite probar cada copia del episodio y ver sus pistas reales sin perder el punto de reproducción. Las etiquetas del proveedor se muestran por separado del idioma detectado.",
-  "releaseNotes": "Audio y versión permite probar cada copia del episodio y ver sus pistas reales sin perder el punto de reproducción. Las etiquetas del proveedor se muestran por separado del idioma detectado.",
-  "sha256": "f64702734a21339e16bb74a8d034ec77f9d18d0d670a665f7c596562f116568b",
-  "sizeBytes": 25797475
+  "publishedAt": "2026-12-09",
+  "changelog": "Películas y series usan solo el catálogo de la cuenta activa de AXE. Se eliminan las copias heredadas de otras listas; la TV en vivo no cambia.",
+  "releaseNotes": "Películas y series usan solo el catálogo de la cuenta activa de AXE. Se eliminan las copias heredadas de otras listas; la TV en vivo no cambia.",
+  "sha256": "3def6f60c2d00b1b429cc3b0d024d6fd01fdaa63c26b3dce7848ab04d30580ed",
+  "sizeBytes": 25781091
 }
