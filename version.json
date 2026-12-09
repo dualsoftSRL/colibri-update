@@ -1,12 +1,12 @@
 {
-  "versionCode": 209,
-  "versionName": "3.08",
+  "versionCode": 210,
+  "versionName": "3.09",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": false,
   "publishedAt": "2026-12-09",
-  "changelog": "Corrige el arranque detenido al 10%. Los perfiles y la primera lista disponible ya no esperan al catálogo completo. Si AXE no responde, la app indica el motivo y permite reintentar.",
-  "releaseNotes": "Corrige el arranque detenido al 10%. Los perfiles y la primera lista disponible ya no esperan al catálogo completo. Si AXE no responde, la app indica el motivo y permite reintentar.",
-  "sha256": "8df730635ed90b29def1a153da2fdf573b1a63ce7d900b937a0cf51583c6fa3e",
-  "sizeBytes": 25781091
+  "changelog": "Vincula la lista de AXE desde la pantalla de error de catálogo, sin cerrar sesión ni cambiar la TV en vivo. Los datos de AXE se guardan cifrados en el televisor.",
+  "releaseNotes": "Vincula la lista de AXE desde la pantalla de error de catálogo, sin cerrar sesión ni cambiar la TV en vivo. Los datos de AXE se guardan cifrados en el televisor.",
+  "sha256": "522bbc11a05defb50a2388ad94b0464f4203b3220ae69b11fb71f16b3167ccdb",
+  "sizeBytes": 25797475
 }
