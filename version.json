@@ -1,12 +1,12 @@
 {
-  "versionCode": 210,
-  "versionName": "3.09",
+  "versionCode": 211,
+  "versionName": "3.10",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": false,
   "publishedAt": "2026-12-09",
-  "changelog": "Vincula la lista de AXE desde la pantalla de error de catálogo, sin cerrar sesión ni cambiar la TV en vivo. Los datos de AXE se guardan cifrados en el televisor.",
-  "releaseNotes": "Vincula la lista de AXE desde la pantalla de error de catálogo, sin cerrar sesión ni cambiar la TV en vivo. Los datos de AXE se guardan cifrados en el televisor.",
-  "sha256": "522bbc11a05defb50a2388ad94b0464f4203b3220ae69b11fb71f16b3167ccdb",
-  "sizeBytes": 25797475
+  "changelog": "Colibrí usa directamente la cuenta de AXE ya guardada al iniciar sesión. Se elimina el formulario de vinculación adicional. Puedes actualizar sin cerrar sesión ni borrar datos.",
+  "releaseNotes": "Colibrí usa directamente la cuenta de AXE ya guardada al iniciar sesión. Se elimina el formulario de vinculación adicional. Puedes actualizar sin cerrar sesión ni borrar datos.",
+  "sha256": "9a4776f800326162f70233816e57fbc419282bd572191dd0acb4a162d1757cfb",
+  "sizeBytes": 25781091
 }
