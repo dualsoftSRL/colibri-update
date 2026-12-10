@@ -1,12 +1,12 @@
 {
-  "versionCode": 223,
-  "versionName": "3.22",
+  "versionCode": 224,
+  "versionName": "3.23",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-10",
-  "changelog": "v3.22: Saltar intro, saltar resumen y Siguiente episodio exacto al inicio de creditos (TheIntroDB + cache Supabase + capitulos MKV/MP4).",
-  "releaseNotes": "v3.22: Saltar intro, saltar resumen y Siguiente episodio exacto al inicio de creditos (TheIntroDB + cache Supabase + capitulos MKV/MP4).",
-  "sha256": "2ace967ed1b7538fe2b6f412d4f3b7a875a009c11096c416c0d7c0f16d72c78e",
+  "changelog": "v3.23: Episodios de series ahora cargan titulo, descripcion y miniatura en espanol directamente desde TMDB API (es-MX con respaldo es-ES).",
+  "releaseNotes": "v3.23: Episodios de series ahora cargan titulo, descripcion y miniatura en espanol directamente desde TMDB API (es-MX con respaldo es-ES).",
+  "sha256": "436cc00a138129af64730f919c72021f9f4f8dd97a1be40bfe7b05baaa231454",
   "sizeBytes": 25813863
 }
