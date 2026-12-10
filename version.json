@@ -1,12 +1,12 @@
 {
-  "versionCode": 211,
-  "versionName": "3.10",
+  "versionCode": 212,
+  "versionName": "3.11",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": false,
   "publishedAt": "2026-12-09",
-  "changelog": "Colibrí usa directamente la cuenta de AXE ya guardada al iniciar sesión. Se elimina el formulario de vinculación adicional. Puedes actualizar sin cerrar sesión ni borrar datos.",
-  "releaseNotes": "Colibrí usa directamente la cuenta de AXE ya guardada al iniciar sesión. Se elimina el formulario de vinculación adicional. Puedes actualizar sin cerrar sesión ni borrar datos.",
-  "sha256": "9a4776f800326162f70233816e57fbc419282bd572191dd0acb4a162d1757cfb",
-  "sizeBytes": 25781091
+  "changelog": "La ficha de series muestra los episodios de AXE sin esperar los metadatos. TMDB completa las imágenes y descripciones en español, y las series relacionadas se limitan a la lista disponible en AXE.",
+  "releaseNotes": "La ficha de series muestra los episodios de AXE sin esperar los metadatos. TMDB completa las imágenes y descripciones en español, y las series relacionadas se limitan a la lista disponible en AXE.",
+  "sha256": "cc548c6309c700d697f0431ee0431a7845b747d2f3e5f612c3d2b39a7a330465",
+  "sizeBytes": 25797475
 }
