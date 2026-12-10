@@ -1,12 +1,12 @@
 {
-  "versionCode": 220,
-  "versionName": "3.19",
+  "versionCode": 221,
+  "versionName": "3.20",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-10",
-  "changelog": "v3.19: Auto-sincronizacion silenciosa de sesion y lista VOD al abrir (nunca mas hay que cerrar sesion tras actualizar) + soporte directo de credenciales de fuente.",
-  "releaseNotes": "v3.19: Auto-sincronizacion silenciosa de sesion y lista VOD al abrir (nunca mas hay que cerrar sesion tras actualizar) + soporte directo de credenciales de fuente.",
-  "sha256": "421e0413a8209630280d394070c78f6abb3433cd5dc0447d76b5504a48fd29b3",
+  "changelog": "v3.20: Correccion de boton Reproducir (elimina falso Proximamente), restauracion de Mi lista y Continuar viendo, y carga de episodios de series desde lista asignada.",
+  "releaseNotes": "v3.20: Correccion de boton Reproducir (elimina falso Proximamente), restauracion de Mi lista y Continuar viendo, y carga de episodios de series desde lista asignada.",
+  "sha256": "87ccc457ea1b9d617a08825ccb6164bbe71ea8f41037fa77964e3028a000f624",
   "sizeBytes": 25797475
 }
