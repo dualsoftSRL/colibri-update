@@ -1,12 +1,12 @@
 {
-  "versionCode": 228,
-  "versionName": "3.27",
+  "versionCode": 229,
+  "versionName": "3.28",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-10",
-  "changelog": "v3.27: Configuracion redisenada y mas limpia, selector de 30 avatares, botones de detalle con etiquetas al enfocar, foco restaurado en Ver catalogo, Mi Lista sincronizada y correccion de Saltar intro al cambiar de episodio.",
-  "releaseNotes": "v3.27: Configuracion redisenada y mas limpia, selector de 30 avatares, botones de detalle con etiquetas al enfocar, foco restaurado en Ver catalogo, Mi Lista sincronizada y correccion de Saltar intro al cambiar de episodio.",
-  "sha256": "a2bc6cb7f4f88475a8e127a2173f6de71cf78d47e2d2e5f85b507773cd153b48",
-  "sizeBytes": 25813859
+  "changelog": "v3.28: Correccion de foco en el reproductor para abrir siempre la barra de progreso y minutos al pulsar Abajo, sincronizacion inmediata de tiempo y mejor contraste del OSD.",
+  "releaseNotes": "v3.28: Correccion de foco en el reproductor para abrir siempre la barra de progreso y minutos al pulsar Abajo, sincronizacion inmediata de tiempo y mejor contraste del OSD.",
+  "sha256": "c39dd150644a13785ea194a70268aaa3419c3ef76844ab05b7dfeabe97a04d9b",
+  "sizeBytes": 25813863
 }
