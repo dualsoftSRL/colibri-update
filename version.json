@@ -1,12 +1,12 @@
 {
-  "versionCode": 224,
-  "versionName": "3.23",
+  "versionCode": 225,
+  "versionName": "3.24",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-10",
-  "changelog": "v3.23: Episodios de series ahora cargan titulo, descripcion y miniatura en espanol directamente desde TMDB API (es-MX con respaldo es-ES).",
-  "releaseNotes": "v3.23: Episodios de series ahora cargan titulo, descripcion y miniatura en espanol directamente desde TMDB API (es-MX con respaldo es-ES).",
-  "sha256": "436cc00a138129af64730f919c72021f9f4f8dd97a1be40bfe7b05baaa231454",
+  "changelog": "v3.24: Seleccion automatica de audio en espanol (es/spa y Castellano) cuando el perfil tiene Espanol configurado, en lugar de caer a ingles.",
+  "releaseNotes": "v3.24: Seleccion automatica de audio en espanol (es/spa y Castellano) cuando el perfil tiene Espanol configurado, en lugar de caer a ingles.",
+  "sha256": "8bace14edeb54ab113b6ef201f6ea61973c5fe6d21303e01d69589e273eeef86",
   "sizeBytes": 25813863
 }
