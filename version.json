@@ -1,12 +1,12 @@
 {
-  "versionCode": 216,
-  "versionName": "3.15",
+  "versionCode": 217,
+  "versionName": "3.16",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-10",
-  "changelog": "v3.15: Arranque instantaneo (<2s) del catalogo por lista VOD asignada, corrigiendo skeleton infinito y soporte para titulos sin TMDB.",
-  "releaseNotes": "v3.15: Arranque instantaneo (<2s) del catalogo por lista VOD asignada, corrigiendo skeleton infinito y soporte para titulos sin TMDB.",
-  "sha256": "9d61f5092d86743fd0f850bda35e7389636fefc8f5a99ab05327fc2cf67fe34a",
+  "changelog": "v3.16: Login unico contra Colibri garantizando vod_list_id inmediato (~2s de carga, sin esperar 80s) y Conciertos activos desde la lista asignada.",
+  "releaseNotes": "v3.16: Login unico contra Colibri garantizando vod_list_id inmediato (~2s de carga, sin esperar 80s) y Conciertos activos desde la lista asignada.",
+  "sha256": "ea953068b2b356a1b036449ac58240325667202ba83d707590f067c9c79f1785",
   "sizeBytes": 25797475
 }
