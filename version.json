@@ -1,12 +1,12 @@
 {
-  "versionCode": 218,
-  "versionName": "3.17",
+  "versionCode": 219,
+  "versionName": "3.18",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-10",
-  "changelog": "v3.17: Conciertos, busqueda, navegacion y detalle consultan directo la lista VOD administrada sin bloquear ni descargar AXE completo.",
-  "releaseNotes": "v3.17: Conciertos, busqueda, navegacion y detalle consultan directo la lista VOD administrada sin bloquear ni descargar AXE completo.",
-  "sha256": "b6c6be5ee629fae88b78b989bfd60e04b36957243ea7b36e0d58038e70805e33",
+  "changelog": "v3.18: Peliculas con slider y 19 categorias, Series con estrenos y tops reales, 44 Conciertos activos por decadas y limpieza de textos de ejemplo en login.",
+  "releaseNotes": "v3.18: Peliculas con slider y 19 categorias, Series con estrenos y tops reales, 44 Conciertos activos por decadas y limpieza de textos de ejemplo en login.",
+  "sha256": "f58d10a827f8b731b6896484c296da046778542500be20f20280f00621541944",
   "sizeBytes": 25797475
 }
