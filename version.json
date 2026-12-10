@@ -1,12 +1,12 @@
 {
-  "versionCode": 213,
-  "versionName": "3.12",
+  "versionCode": 214,
+  "versionName": "3.13",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": false,
-  "publishedAt": "2026-12-09",
-  "changelog": "Colibrí muestra el indicador de carga mientras AXE responde y abre la primera lista disponible. Si no llegan películas ni series, muestra el error y permite reintentar.",
-  "releaseNotes": "Colibrí muestra el indicador de carga mientras AXE responde y abre la primera lista disponible. Si no llegan películas ni series, muestra el error y permite reintentar.",
-  "sha256": "889b9461ae92745a1569b56ae11e3310db6a99bed0f49b356a9e63af68ba7361",
-  "sizeBytes": 25797475
+  "publishedAt": "2026-12-10",
+  "changelog": "Pantalla de carga simplificada y textos de la interfaz unificados con la marca Colibrí. La reproducción y el catálogo siguen funcionando igual.",
+  "releaseNotes": "Pantalla de carga simplificada y textos de la interfaz unificados con la marca Colibrí. La reproducción y el catálogo siguen funcionando igual.",
+  "sha256": "f56cde05327f588cbfc0c983825cc30373cd0ae91a0c1464baeadc9576d5c8ae",
+  "sizeBytes": 25781091
 }
