@@ -1,12 +1,12 @@
 {
-  "versionCode": 225,
-  "versionName": "3.24",
+  "versionCode": 226,
+  "versionName": "3.25",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-10",
-  "changelog": "v3.24: Seleccion automatica de audio en espanol (es/spa y Castellano) cuando el perfil tiene Espanol configurado, en lugar de caer a ingles.",
-  "releaseNotes": "v3.24: Seleccion automatica de audio en espanol (es/spa y Castellano) cuando el perfil tiene Espanol configurado, en lugar de caer a ingles.",
-  "sha256": "8bace14edeb54ab113b6ef201f6ea61973c5fe6d21303e01d69589e273eeef86",
+  "changelog": "v3.25: Boton Saltar intro visible y pre-seleccionado sobre el video (1 clic en Enter/OK para saltar, Atras para ocultarlo), alcanzable desde el D-pad y con cierre automatico al terminar el intro.",
+  "releaseNotes": "v3.25: Boton Saltar intro visible y pre-seleccionado sobre el video (1 clic en Enter/OK para saltar, Atras para ocultarlo), alcanzable desde el D-pad y con cierre automatico al terminar el intro.",
+  "sha256": "027e90563d8a6b4987dadebb3b2cd8672dc7d594a654008c8b4c61477910d4ef",
   "sizeBytes": 25813863
 }
