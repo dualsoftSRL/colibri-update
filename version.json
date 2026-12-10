@@ -1,12 +1,12 @@
 {
-  "versionCode": 221,
-  "versionName": "3.20",
+  "versionCode": 222,
+  "versionName": "3.21",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-10",
-  "changelog": "v3.20: Correccion de boton Reproducir (elimina falso Proximamente), restauracion de Mi lista y Continuar viendo, y carga de episodios de series desde lista asignada.",
-  "releaseNotes": "v3.20: Correccion de boton Reproducir (elimina falso Proximamente), restauracion de Mi lista y Continuar viendo, y carga de episodios de series desde lista asignada.",
-  "sha256": "87ccc457ea1b9d617a08825ccb6164bbe71ea8f41037fa77964e3028a000f624",
+  "changelog": "v3.21: Sinopsis instantanea en espanol (sin destello de 'no disponible') y episodios de series enriquecidos con titulo, descripcion y miniatura de TMDB en espanol.",
+  "releaseNotes": "v3.21: Sinopsis instantanea en espanol (sin destello de 'no disponible') y episodios de series enriquecidos con titulo, descripcion y miniatura de TMDB en espanol.",
+  "sha256": "3dc7c62234e9e76b71e379146c487299254e9d56a4c4adb79c98f3fadcbaf89f",
   "sizeBytes": 25797475
 }
