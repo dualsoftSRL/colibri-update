@@ -1,12 +1,12 @@
 {
-  "versionCode": 214,
-  "versionName": "3.13",
+  "versionCode": 215,
+  "versionName": "3.14",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
-  "mandatory": false,
+  "mandatory": true,
   "publishedAt": "2026-12-10",
-  "changelog": "Pantalla de carga simplificada y textos de la interfaz unificados con la marca Colibrí. La reproducción y el catálogo siguen funcionando igual.",
-  "releaseNotes": "Pantalla de carga simplificada y textos de la interfaz unificados con la marca Colibrí. La reproducción y el catálogo siguen funcionando igual.",
-  "sha256": "f56cde05327f588cbfc0c983825cc30373cd0ae91a0c1464baeadc9576d5c8ae",
-  "sizeBytes": 25781091
+  "changelog": "v3.14: Catalogo VOD administrado por listas (Peliculas, Series y Conciertos) con autorizacion de reproduccion en backend.",
+  "releaseNotes": "v3.14: Catalogo VOD administrado por listas (Peliculas, Series y Conciertos) con autorizacion de reproduccion en backend.",
+  "sha256": "b43f69a4f6e9e0aedfa8c1f4403342af5b33e2e8ca288102c767e54850c4d070",
+  "sizeBytes": 25797475
 }
