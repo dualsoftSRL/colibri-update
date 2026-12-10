@@ -1,12 +1,12 @@
 {
-  "versionCode": 226,
-  "versionName": "3.25",
+  "versionCode": 227,
+  "versionName": "3.26",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-10",
-  "changelog": "v3.25: Boton Saltar intro visible y pre-seleccionado sobre el video (1 clic en Enter/OK para saltar, Atras para ocultarlo), alcanzable desde el D-pad y con cierre automatico al terminar el intro.",
-  "releaseNotes": "v3.25: Boton Saltar intro visible y pre-seleccionado sobre el video (1 clic en Enter/OK para saltar, Atras para ocultarlo), alcanzable desde el D-pad y con cierre automatico al terminar el intro.",
-  "sha256": "027e90563d8a6b4987dadebb3b2cd8672dc7d594a654008c8b4c61477910d4ef",
-  "sizeBytes": 25813863
+  "changelog": "v3.26: Post-Play con foco automatico, barra del reproductor mas limpia (solo iconos en Audio/Sub), etiqueta Espanol simplificada, Continuar viendo abre detalle limpio, botones de Detalle compactos (40dp) y correccion de Ver despues.",
+  "releaseNotes": "v3.26: Post-Play con foco automatico, barra del reproductor mas limpia (solo iconos en Audio/Sub), etiqueta Espanol simplificada, Continuar viendo abre detalle limpio, botones de Detalle compactos (40dp) y correccion de Ver despues.",
+  "sha256": "503ba66b5cb987d466b25b756eb4f361c3a451fcc23663df958e52f11626d6ed",
+  "sizeBytes": 25797475
 }
