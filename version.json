@@ -1,12 +1,12 @@
 {
-  "versionCode": 212,
-  "versionName": "3.11",
+  "versionCode": 213,
+  "versionName": "3.12",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": false,
   "publishedAt": "2026-12-09",
-  "changelog": "La ficha de series muestra los episodios de AXE sin esperar los metadatos. TMDB completa las imágenes y descripciones en español, y las series relacionadas se limitan a la lista disponible en AXE.",
-  "releaseNotes": "La ficha de series muestra los episodios de AXE sin esperar los metadatos. TMDB completa las imágenes y descripciones en español, y las series relacionadas se limitan a la lista disponible en AXE.",
-  "sha256": "cc548c6309c700d697f0431ee0431a7845b747d2f3e5f612c3d2b39a7a330465",
+  "changelog": "Colibrí muestra el indicador de carga mientras AXE responde y abre la primera lista disponible. Si no llegan películas ni series, muestra el error y permite reintentar.",
+  "releaseNotes": "Colibrí muestra el indicador de carga mientras AXE responde y abre la primera lista disponible. Si no llegan películas ni series, muestra el error y permite reintentar.",
+  "sha256": "889b9461ae92745a1569b56ae11e3310db6a99bed0f49b356a9e63af68ba7361",
   "sizeBytes": 25797475
 }
