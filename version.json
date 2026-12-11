@@ -1,12 +1,12 @@
 {
-  "versionCode": 232,
-  "versionName": "3.31",
+  "versionCode": 233,
+  "versionName": "3.32",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-11",
-  "changelog": "v3.31: Hotfix de arranque (corrige pantalla negra al abrir la app tras v3.30), etiqueta Visto en episodios anteriores y limpieza de tarjetas duplicadas en Seguir viendo.",
-  "releaseNotes": "v3.31: Hotfix de arranque (corrige pantalla negra al abrir la app tras v3.30), etiqueta Visto en episodios anteriores y limpieza de tarjetas duplicadas en Seguir viendo.",
-  "sha256": "912e9a321b71125455c8b6f803ba597e925a19a9c64d091c1070b331ff3f32e6",
+  "changelog": "v3.32: Correccion al cancelar Post-Play con Back para no saltar ni marcar como vistos los episodios siguientes al terminar un capitulo.",
+  "releaseNotes": "v3.32: Correccion al cancelar Post-Play con Back para no saltar ni marcar como vistos los episodios siguientes al terminar un capitulo.",
+  "sha256": "462e56f17959b93f41d46a76d5ab6fc3bf4ca2efaeb76676259c9dc52205a8a1",
   "sizeBytes": 25846627
 }
