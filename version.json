@@ -1,12 +1,12 @@
 {
-  "versionCode": 233,
-  "versionName": "3.32",
+  "versionCode": 234,
+  "versionName": "3.33",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-11",
-  "changelog": "v3.32: Correccion al cancelar Post-Play con Back para no saltar ni marcar como vistos los episodios siguientes al terminar un capitulo.",
-  "releaseNotes": "v3.32: Correccion al cancelar Post-Play con Back para no saltar ni marcar como vistos los episodios siguientes al terminar un capitulo.",
-  "sha256": "462e56f17959b93f41d46a76d5ab6fc3bf4ca2efaeb76676259c9dc52205a8a1",
+  "changelog": "v3.33: Mantener presionado OK sobre cualquier episodio para marcarlo como Visto o No visto con sincronizacion automatica.",
+  "releaseNotes": "v3.33: Mantener presionado OK sobre cualquier episodio para marcarlo como Visto o No visto con sincronizacion automatica.",
+  "sha256": "4d83b5cf6e79560bb6d8758cbd668416993d6d9f6fb2b8ef93479f990024a167",
   "sizeBytes": 25846627
 }
