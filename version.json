@@ -1,12 +1,12 @@
 {
-  "versionCode": 230,
-  "versionName": "3.29",
+  "versionCode": 231,
+  "versionName": "3.30",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-11",
-  "changelog": "v3.29: Salto automatico a la siguiente temporada, Post-Play estilo Netflix sin pantallas en negro, avance diferido fluido, retroceso instantaneo (35s), pantalla en pausa, control Sigues viendo, memoria de audio/subtitulos por serie, saltar intro automatico y velocidad de reproduccion.",
-  "releaseNotes": "v3.29: Salto automatico a la siguiente temporada, Post-Play estilo Netflix sin pantallas en negro, avance diferido fluido, retroceso instantaneo (35s), pantalla en pausa, control Sigues viendo, memoria de audio/subtitulos por serie, saltar intro automatico y velocidad de reproduccion.",
-  "sha256": "ef9bf47ad0916678d499fe232f0a39bdc6ae03d2ded3808f8ac5e789bb430832",
-  "sizeBytes": 25846631
+  "changelog": "v3.30: Etiqueta Visto automatica en episodios anteriores al episodio en curso y limpieza automatica de tarjetas duplicadas o huerfanas en Seguir viendo.",
+  "releaseNotes": "v3.30: Etiqueta Visto automatica en episodios anteriores al episodio en curso y limpieza automatica de tarjetas duplicadas o huerfanas en Seguir viendo.",
+  "sha256": "59c7f5b0a8475a949a30349ef26de4f081b9af5ad862bab656316ef4bd8ef1ea",
+  "sizeBytes": 25846627
 }
