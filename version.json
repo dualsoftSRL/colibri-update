@@ -1,12 +1,12 @@
 {
-  "versionCode": 235,
-  "versionName": "3.34",
+  "versionCode": 236,
+  "versionName": "3.35",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-11",
-  "changelog": "v3.34: Arranque mas rapido con pre-resolucion al enfocar Reproducir, MediaSession para Alexa y teclas multimedia, Modo noche (realce de dialogos), carrusel visual de episodios con Arriba, estilos personalizados de subtitulos y telemetria en Supabase.",
-  "releaseNotes": "v3.34: Arranque mas rapido con pre-resolucion al enfocar Reproducir, MediaSession para Alexa y teclas multimedia, Modo noche (realce de dialogos), carrusel visual de episodios con Arriba, estilos personalizados de subtitulos y telemetria en Supabase.",
-  "sha256": "eb6829ecebec35eae79db355bd686c11bf2b764260d89ac822f752be807558d8",
-  "sizeBytes": 26079808
+  "changelog": "v3.35: Nueva seccion Ganadoras del Oscar con formato de anos tras Mejores valoradas, fila compacta de apps de streaming con boton Filtrar, correccion de clasificacion +18 en sliders, bloqueo de foco al final de carruseles y scroll dinamico al inicio al presionar Atras.",
+  "releaseNotes": "v3.35: Nueva seccion Ganadoras del Oscar con formato de anos tras Mejores valoradas, fila compacta de apps de streaming con boton Filtrar, correccion de clasificacion +18 en sliders, bloqueo de foco al final de carruseles y scroll dinamico al inicio al presionar Atras.",
+  "sha256": "fa7a631cbec89c8136b5fd24a64c3e6be390d38ddc29e0183b73b214e9d18243",
+  "sizeBytes": 26112576
 }
