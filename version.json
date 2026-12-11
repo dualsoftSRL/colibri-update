@@ -1,12 +1,12 @@
 {
-  "versionCode": 238,
-  "versionName": "3.37",
+  "versionCode": 239,
+  "versionName": "3.38",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-11",
-  "changelog": "v3.37: Mejoras en Mi Perfil, Gestion de Perfiles y Control Parental (desbloqueo rapido con PIN de 4 digitos, editor con avatar real y cuadricula 6x5, saltar intro por perfil) y salida directa al presionar Atras con el menu superior seleccionado desde TV, Radio o VOD.",
-  "releaseNotes": "v3.37: Mejoras en Mi Perfil, Gestion de Perfiles y Control Parental (desbloqueo rapido con PIN de 4 digitos, editor con avatar real y cuadricula 6x5, saltar intro por perfil) y salida directa al presionar Atras con el menu superior seleccionado desde TV, Radio o VOD.",
-  "sha256": "306a27d51bf07d81dd8c7cc5514921320ec0cd9fb2b0652aa74c8f901b59aa07",
+  "changelog": "v3.38: Correccion de OK para reanudar desde la pantalla en pausa, solucion de Atras en TV en Vivo y Radio cuando el menu superior esta seleccionado, y banner de confirmacion rapida al salir de la app o del reproductor (Atras de nuevo para salir, OK para continuar).",
+  "releaseNotes": "v3.38: Correccion de OK para reanudar desde la pantalla en pausa, solucion de Atras en TV en Vivo y Radio cuando el menu superior esta seleccionado, y banner de confirmacion rapida al salir de la app o del reproductor (Atras de nuevo para salir, OK para continuar).",
+  "sha256": "7e8e3eebaf17236063afae8974f72f63f31926a4b95d2f1e2068ea9b0ce85161",
   "sizeBytes": 26128960
 }
