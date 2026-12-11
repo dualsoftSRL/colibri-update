@@ -1,12 +1,12 @@
 {
-  "versionCode": 229,
-  "versionName": "3.28",
+  "versionCode": 230,
+  "versionName": "3.29",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
-  "publishedAt": "2026-12-10",
-  "changelog": "v3.28: Correccion de foco en el reproductor para abrir siempre la barra de progreso y minutos al pulsar Abajo, sincronizacion inmediata de tiempo y mejor contraste del OSD.",
-  "releaseNotes": "v3.28: Correccion de foco en el reproductor para abrir siempre la barra de progreso y minutos al pulsar Abajo, sincronizacion inmediata de tiempo y mejor contraste del OSD.",
-  "sha256": "c39dd150644a13785ea194a70268aaa3419c3ef76844ab05b7dfeabe97a04d9b",
-  "sizeBytes": 25813863
+  "publishedAt": "2026-12-11",
+  "changelog": "v3.29: Salto automatico a la siguiente temporada, Post-Play estilo Netflix sin pantallas en negro, avance diferido fluido, retroceso instantaneo (35s), pantalla en pausa, control Sigues viendo, memoria de audio/subtitulos por serie, saltar intro automatico y velocidad de reproduccion.",
+  "releaseNotes": "v3.29: Salto automatico a la siguiente temporada, Post-Play estilo Netflix sin pantallas en negro, avance diferido fluido, retroceso instantaneo (35s), pantalla en pausa, control Sigues viendo, memoria de audio/subtitulos por serie, saltar intro automatico y velocidad de reproduccion.",
+  "sha256": "ef9bf47ad0916678d499fe232f0a39bdc6ae03d2ded3808f8ac5e789bb430832",
+  "sizeBytes": 25846631
 }
