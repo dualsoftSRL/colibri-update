@@ -1,12 +1,12 @@
 {
-  "versionCode": 236,
-  "versionName": "3.35",
+  "versionCode": 237,
+  "versionName": "3.36",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-11",
-  "changelog": "v3.35: Nueva seccion Ganadoras del Oscar con formato de anos tras Mejores valoradas, fila compacta de apps de streaming con boton Filtrar, correccion de clasificacion +18 en sliders, bloqueo de foco al final de carruseles y scroll dinamico al inicio al presionar Atras.",
-  "releaseNotes": "v3.35: Nueva seccion Ganadoras del Oscar con formato de anos tras Mejores valoradas, fila compacta de apps de streaming con boton Filtrar, correccion de clasificacion +18 en sliders, bloqueo de foco al final de carruseles y scroll dinamico al inicio al presionar Atras.",
-  "sha256": "fa7a631cbec89c8136b5fd24a64c3e6be390d38ddc29e0183b73b214e9d18243",
+  "changelog": "v3.36: Ajuste visual en Ganadoras del Oscar para evitar que el ano se superponga con la caratula y mejorar la legibilidad de los titulos.",
+  "releaseNotes": "v3.36: Ajuste visual en Ganadoras del Oscar para evitar que el ano se superponga con la caratula y mejorar la legibilidad de los titulos.",
+  "sha256": "8090671574d33de26de2fdae62af74b7381db008c960e08c609cb90048f6033e",
   "sizeBytes": 26112576
 }
