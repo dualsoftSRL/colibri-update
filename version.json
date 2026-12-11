@@ -1,12 +1,12 @@
 {
-  "versionCode": 239,
-  "versionName": "3.38",
+  "versionCode": 240,
+  "versionName": "3.39",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-11",
-  "changelog": "v3.38: Correccion de OK para reanudar desde la pantalla en pausa, solucion de Atras en TV en Vivo y Radio cuando el menu superior esta seleccionado, y banner de confirmacion rapida al salir de la app o del reproductor (Atras de nuevo para salir, OK para continuar).",
-  "releaseNotes": "v3.38: Correccion de OK para reanudar desde la pantalla en pausa, solucion de Atras en TV en Vivo y Radio cuando el menu superior esta seleccionado, y banner de confirmacion rapida al salir de la app o del reproductor (Atras de nuevo para salir, OK para continuar).",
-  "sha256": "7e8e3eebaf17236063afae8974f72f63f31926a4b95d2f1e2068ea9b0ce85161",
+  "changelog": "v3.39: Nuevo boton de actualizacion en la barra superior con verificacion silenciosa cada 30 segundos (se enciende en verde cuando hay nueva version sin interrumpir el uso).",
+  "releaseNotes": "v3.39: Nuevo boton de actualizacion en la barra superior con verificacion silenciosa cada 30 segundos (se enciende en verde cuando hay nueva version sin interrumpir el uso).",
+  "sha256": "009520df9f5bef109c7771f208b1c8cc226ce58f10dcf534d68de213f17a17fa",
   "sizeBytes": 26128960
 }
