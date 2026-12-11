@@ -1,12 +1,12 @@
 {
-  "versionCode": 237,
-  "versionName": "3.36",
+  "versionCode": 238,
+  "versionName": "3.37",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-11",
-  "changelog": "v3.36: Ajuste visual en Ganadoras del Oscar para evitar que el ano se superponga con la caratula y mejorar la legibilidad de los titulos.",
-  "releaseNotes": "v3.36: Ajuste visual en Ganadoras del Oscar para evitar que el ano se superponga con la caratula y mejorar la legibilidad de los titulos.",
-  "sha256": "8090671574d33de26de2fdae62af74b7381db008c960e08c609cb90048f6033e",
-  "sizeBytes": 26112576
+  "changelog": "v3.37: Mejoras en Mi Perfil, Gestion de Perfiles y Control Parental (desbloqueo rapido con PIN de 4 digitos, editor con avatar real y cuadricula 6x5, saltar intro por perfil) y salida directa al presionar Atras con el menu superior seleccionado desde TV, Radio o VOD.",
+  "releaseNotes": "v3.37: Mejoras en Mi Perfil, Gestion de Perfiles y Control Parental (desbloqueo rapido con PIN de 4 digitos, editor con avatar real y cuadricula 6x5, saltar intro por perfil) y salida directa al presionar Atras con el menu superior seleccionado desde TV, Radio o VOD.",
+  "sha256": "306a27d51bf07d81dd8c7cc5514921320ec0cd9fb2b0652aa74c8f901b59aa07",
+  "sizeBytes": 26128960
 }
