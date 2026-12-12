@@ -1,12 +1,12 @@
 {
-  "versionCode": 241,
-  "versionName": "3.40",
+  "versionCode": 242,
+  "versionName": "3.41",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-11",
-  "changelog": "v3.40: Sincronizacion automatica del inventario completo (Wildwood y nuevos titulos), busqueda completa insensible a tildes y titulos localizados, categorias mapeadas de Peliculas y Series (Turcas, Deporte, IMDb Top 250 Rated, Dominicanas, etc.) y separacion clara entre Estrenos y Agregados recientemente.",
-  "releaseNotes": "v3.40: Sincronizacion automatica del inventario completo (Wildwood y nuevos titulos), busqueda completa insensible a tildes y titulos localizados, categorias mapeadas de Peliculas y Series (Turcas, Deporte, IMDb Top 250 Rated, Dominicanas, etc.) y separacion clara entre Estrenos y Agregados recientemente.",
-  "sha256": "c6a0dc6c9a3d9c4def930818c7f6646000553b8d2519895a7b362dca0c5ee857",
+  "changelog": "v3.41: Correccion de carga de episodios en series (elimina falsos Proximamente y agrega boton Reintentar ante fallos), identidad estable ante sincronizaciones del catalogo, continuidad entre episodios sin reiniciar sesion y deduplicacion segura en Seguir viendo.",
+  "releaseNotes": "v3.41: Correccion de carga de episodios en series (elimina falsos Proximamente y agrega boton Reintentar ante fallos), identidad estable ante sincronizaciones del catalogo, continuidad entre episodios sin reiniciar sesion y deduplicacion segura en Seguir viendo.",
+  "sha256": "82424e4983c190f16b283182bfafc602216e5de7400a673ed5b008d32ed7092c",
   "sizeBytes": 26145344
 }
