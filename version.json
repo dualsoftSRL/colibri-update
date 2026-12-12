@@ -1,12 +1,12 @@
 {
-  "versionCode": 247,
-  "versionName": "3.46",
+  "versionCode": 248,
+  "versionName": "3.47",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-12",
-  "changelog": "v3.46: Correccion de busqueda con 2 letras (ej. PU) y al pulsar sugerencias con tilde (ej. Puente de espias), debounce reducido a 450ms y busqueda acelerada con indices pg_trgm en servidor.",
-  "releaseNotes": "v3.46: Correccion de busqueda con 2 letras (ej. PU) y al pulsar sugerencias con tilde (ej. Puente de espias), debounce reducido a 450ms y busqueda acelerada con indices pg_trgm en servidor.",
-  "sha256": "25a9a6501730b8076fc1cc1812332bfdd9b1ba6efb8b298c0527106e54867e4f",
+  "changelog": "v3.47: Clasificacion por edad siempre visible en todas las caratulas VOD (Inicio, Peliculas, Series, Busqueda, Top 10 y Ganadoras del Oscar).",
+  "releaseNotes": "v3.47: Clasificacion por edad siempre visible en todas las caratulas VOD (Inicio, Peliculas, Series, Busqueda, Top 10 y Ganadoras del Oscar).",
+  "sha256": "8794cb079a80a5794f5f6e4fd29cf39e2ac6d9bb480752eb3d599e88ef6200a4",
   "sizeBytes": 26145344
 }
