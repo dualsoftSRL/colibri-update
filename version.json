@@ -1,12 +1,12 @@
 {
-  "versionCode": 246,
-  "versionName": "3.45",
+  "versionCode": 247,
+  "versionName": "3.46",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-12",
-  "changelog": "v3.45: Correccion definitiva de navegacion D-Pad en Busqueda (verificada en emulador Android TV) para entrar directo a los resultados desde teclado, sugerencias y filtros sin quedar atrapado.",
-  "releaseNotes": "v3.45: Correccion definitiva de navegacion D-Pad en Busqueda (verificada en emulador Android TV) para entrar directo a los resultados desde teclado, sugerencias y filtros sin quedar atrapado.",
-  "sha256": "eb8de75acd50aaab1685732d9bcbedbc1e2775be40dd75c8255048601b6ab078",
-  "sizeBytes": 26145348
+  "changelog": "v3.46: Correccion de busqueda con 2 letras (ej. PU) y al pulsar sugerencias con tilde (ej. Puente de espias), debounce reducido a 450ms y busqueda acelerada con indices pg_trgm en servidor.",
+  "releaseNotes": "v3.46: Correccion de busqueda con 2 letras (ej. PU) y al pulsar sugerencias con tilde (ej. Puente de espias), debounce reducido a 450ms y busqueda acelerada con indices pg_trgm en servidor.",
+  "sha256": "25a9a6501730b8076fc1cc1812332bfdd9b1ba6efb8b298c0527106e54867e4f",
+  "sizeBytes": 26145344
 }
