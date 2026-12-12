@@ -1,12 +1,12 @@
 {
-  "versionCode": 240,
-  "versionName": "3.39",
+  "versionCode": 241,
+  "versionName": "3.40",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-11",
-  "changelog": "v3.39: Nuevo boton de actualizacion en la barra superior con verificacion silenciosa cada 30 segundos (se enciende en verde cuando hay nueva version sin interrumpir el uso).",
-  "releaseNotes": "v3.39: Nuevo boton de actualizacion en la barra superior con verificacion silenciosa cada 30 segundos (se enciende en verde cuando hay nueva version sin interrumpir el uso).",
-  "sha256": "009520df9f5bef109c7771f208b1c8cc226ce58f10dcf534d68de213f17a17fa",
-  "sizeBytes": 26128960
+  "changelog": "v3.40: Sincronizacion automatica del inventario completo (Wildwood y nuevos titulos), busqueda completa insensible a tildes y titulos localizados, categorias mapeadas de Peliculas y Series (Turcas, Deporte, IMDb Top 250 Rated, Dominicanas, etc.) y separacion clara entre Estrenos y Agregados recientemente.",
+  "releaseNotes": "v3.40: Sincronizacion automatica del inventario completo (Wildwood y nuevos titulos), busqueda completa insensible a tildes y titulos localizados, categorias mapeadas de Peliculas y Series (Turcas, Deporte, IMDb Top 250 Rated, Dominicanas, etc.) y separacion clara entre Estrenos y Agregados recientemente.",
+  "sha256": "c6a0dc6c9a3d9c4def930818c7f6646000553b8d2519895a7b362dca0c5ee857",
+  "sizeBytes": 26145344
 }
