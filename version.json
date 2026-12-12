@@ -1,12 +1,12 @@
 {
-  "versionCode": 243,
-  "versionName": "3.42",
+  "versionCode": 244,
+  "versionName": "3.43",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-12",
-  "changelog": "v3.42: Busqueda estilo Netflix con teclado simetrico 6x6 sin desbordes, secuencia D-Pad corregida, filtrado instantaneo desde la primera letra, ultimas busquedas/categorias debajo del teclado y completivos de titulos en vivo.",
-  "releaseNotes": "v3.42: Busqueda estilo Netflix con teclado simetrico 6x6 sin desbordes, secuencia D-Pad corregida, filtrado instantaneo desde la primera letra, ultimas busquedas/categorias debajo del teclado y completivos de titulos en vivo.",
-  "sha256": "a42c504032a5c015a6d932c5f5ae5ff964f6bf54adb69e1cfdc0c36d1f880776",
-  "sizeBytes": 26145344
+  "changelog": "v3.43: Busqueda mas compacta (~30% menos espacio en teclado e input), menor margen superior, foco D-Pad corregido para bajar a la lista de recientes y completivos, y pulsacion larga sobre tarjetas para agregar o quitar de Ver despues.",
+  "releaseNotes": "v3.43: Busqueda mas compacta (~30% menos espacio en teclado e input), menor margen superior, foco D-Pad corregido para bajar a la lista de recientes y completivos, y pulsacion larga sobre tarjetas para agregar o quitar de Ver despues.",
+  "sha256": "829dab05d797523f4e56269647084f4be831f3f908e562a28878291da1e47edc",
+  "sizeBytes": 26145348
 }
