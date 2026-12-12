@@ -1,12 +1,12 @@
 {
-  "versionCode": 242,
-  "versionName": "3.41",
+  "versionCode": 243,
+  "versionName": "3.42",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
-  "publishedAt": "2026-12-11",
-  "changelog": "v3.41: Correccion de carga de episodios en series (elimina falsos Proximamente y agrega boton Reintentar ante fallos), identidad estable ante sincronizaciones del catalogo, continuidad entre episodios sin reiniciar sesion y deduplicacion segura en Seguir viendo.",
-  "releaseNotes": "v3.41: Correccion de carga de episodios en series (elimina falsos Proximamente y agrega boton Reintentar ante fallos), identidad estable ante sincronizaciones del catalogo, continuidad entre episodios sin reiniciar sesion y deduplicacion segura en Seguir viendo.",
-  "sha256": "82424e4983c190f16b283182bfafc602216e5de7400a673ed5b008d32ed7092c",
+  "publishedAt": "2026-12-12",
+  "changelog": "v3.42: Busqueda estilo Netflix con teclado simetrico 6x6 sin desbordes, secuencia D-Pad corregida, filtrado instantaneo desde la primera letra, ultimas busquedas/categorias debajo del teclado y completivos de titulos en vivo.",
+  "releaseNotes": "v3.42: Busqueda estilo Netflix con teclado simetrico 6x6 sin desbordes, secuencia D-Pad corregida, filtrado instantaneo desde la primera letra, ultimas busquedas/categorias debajo del teclado y completivos de titulos en vivo.",
+  "sha256": "a42c504032a5c015a6d932c5f5ae5ff964f6bf54adb69e1cfdc0c36d1f880776",
   "sizeBytes": 26145344
 }
