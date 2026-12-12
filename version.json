@@ -1,12 +1,12 @@
 {
-  "versionCode": 244,
-  "versionName": "3.43",
+  "versionCode": 245,
+  "versionName": "3.44",
   "downloaderCode": "9339731",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv.apk",
   "mandatory": true,
   "publishedAt": "2026-12-12",
-  "changelog": "v3.43: Busqueda mas compacta (~30% menos espacio en teclado e input), menor margen superior, foco D-Pad corregido para bajar a la lista de recientes y completivos, y pulsacion larga sobre tarjetas para agregar o quitar de Ver despues.",
-  "releaseNotes": "v3.43: Busqueda mas compacta (~30% menos espacio en teclado e input), menor margen superior, foco D-Pad corregido para bajar a la lista de recientes y completivos, y pulsacion larga sobre tarjetas para agregar o quitar de Ver despues.",
-  "sha256": "829dab05d797523f4e56269647084f4be831f3f908e562a28878291da1e47edc",
+  "changelog": "v3.44: Filtrado inmediato tambien con 2 letras, filtro real por categorias en la lista debajo del teclado, margen superior balanceado y navegacion D-Pad directa al primer resultado desde teclado, sugerencias y filtros.",
+  "releaseNotes": "v3.44: Filtrado inmediato tambien con 2 letras, filtro real por categorias en la lista debajo del teclado, margen superior balanceado y navegacion D-Pad directa al primer resultado desde teclado, sugerencias y filtros.",
+  "sha256": "50da5a22408c3b6daeb76c8f19f52ac612ba11f28cf2c07954e5f07ae4f1c9cf",
   "sizeBytes": 26145348
 }
