@@ -1,12 +1,12 @@
 {
   "channel": "beta",
-  "versionCode": 249,
-  "versionName": "3.48",
+  "versionCode": 250,
+  "versionName": "3.49",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv-beta.apk",
   "mandatory": false,
   "publishedAt": "2026-12-14",
-  "changelog": "v3.48 (BETA): Canal de actualizaciones Beta por usuario, credenciales de plataforma individuales por cliente para VOD y TV en vivo.",
-  "releaseNotes": "v3.48 (BETA): Canal de actualizaciones Beta por usuario, credenciales de plataforma individuales por cliente para VOD y TV en vivo.",
-  "sha256": "06cc43030d3c884a56aacfdc93cc1c609f2ef135c9d077b545ca9cc37015ef92",
+  "changelog": "v3.49 (BETA): En series, el listado de episodios ahora se abre al pulsar Abajo una vez abierto el menu de controles del reproductor (en lugar de Arriba).",
+  "releaseNotes": "v3.49 (BETA): En series, el listado de episodios ahora se abre al pulsar Abajo una vez abierto el menu de controles del reproductor (en lugar de Arriba).",
+  "sha256": "9d02800e7657dacb537adbb0b8d32db485cd08d11e934fdcc2808d6d70514433",
   "sizeBytes": 26145344
 }
