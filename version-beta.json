@@ -1,12 +1,12 @@
 {
   "channel": "beta",
-  "versionCode": 250,
-  "versionName": "3.49",
+  "versionCode": 251,
+  "versionName": "3.50",
   "apkUrl": "https://raw.githubusercontent.com/dualsoftSRL/colibri-update/main/colibri-tv-beta.apk",
   "mandatory": false,
   "publishedAt": "2026-12-14",
-  "changelog": "v3.49 (BETA): En series, el listado de episodios ahora se abre al pulsar Abajo una vez abierto el menu de controles del reproductor (en lugar de Arriba).",
-  "releaseNotes": "v3.49 (BETA): En series, el listado de episodios ahora se abre al pulsar Abajo una vez abierto el menu de controles del reproductor (en lugar de Arriba).",
-  "sha256": "9d02800e7657dacb537adbb0b8d32db485cd08d11e934fdcc2808d6d70514433",
-  "sizeBytes": 26145344
+  "changelog": "v3.50 (BETA): Corrige el salto de foco al menú superior al enfocar 'Ver todo' en los carruseles de categorías/plataformas (Netflix, Prime, Disney+, etc.).",
+  "releaseNotes": "v3.50 (BETA): Corrige el salto de foco al menú superior al enfocar 'Ver todo' en los carruseles de categorías/plataformas (Netflix, Prime, Disney+, etc.).",
+  "sha256": "70a12ed989fc25ac579d2e49555abd533578b14ac43b8ad6e22956c25e175d9e",
+  "sizeBytes": 26145348
 }
